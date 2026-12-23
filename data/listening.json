@@ -1,0 +1,189 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>TWO WORDS AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Washing Machine Warranty</strong></p><p class=\"n-h\"><strong>Personal details</strong></p><p>Name: Judie Smith</p><p>Reference number: [[1]]</p><p>Time of purchase: [[2]]</p><p>Current address: 120 [[3]] Oxford</p><p>Postcode: [[4]]</p><p class=\"n-h\"><strong>Problems</strong></p><p>The floor was wet because of the [[5]]</p><p>The washing machine was out of control and the woman [[6]] immediately</p><p>The floor is made of [[7]]</p><p class=\"n-h\"><strong>Arrangement for the repair work</strong></p><p>Ask a [[8]] to repair the washing machine</p><p>The repairman is available on [[9]]</p><p>The woman’s house is opposite the [[10]]</p>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 11,
+     "to": 14,
+     "head": "Questions 11–14",
+     "instr": [
+      "Choose the correct letters <strong>A - C</strong>"
+     ],
+     "items": [
+      {
+       "n": 11,
+       "q": "According to the speaker, the company",
+       "options": {
+        "A": "has been in business for longer than most of its competitors",
+        "B": "arranges holidays to more destinations than its competitors",
+        "C": "has more customers than its competitors"
+       }
+      },
+      {
+       "n": 12,
+       "q": "Where can customers meet the tour manager before travelling to the Isle of Man?",
+       "options": {
+        "A": "Liverpool",
+        "B": "Heysham",
+        "C": "Luton"
+       }
+      },
+      {
+       "n": 13,
+       "q": "How many lunches are included in the price of holidays?",
+       "options": {
+        "A": "three",
+        "B": "four",
+        "C": "five"
+       }
+      },
+      {
+       "n": 14,
+       "q": "Customers have to pay extra for",
+       "options": {
+        "A": "guaranteeing themselves a larger room",
+        "B": "booking at short notice",
+        "C": "transferring to another date"
+       }
+      }
+     ],
+     "title": "Matthews Island Holidays"
+    },
+    {
+     "type": "html",
+     "from": 15,
+     "to": 20,
+     "head": "Questions 15–20",
+     "instr": [
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>Time table for Isle of Man Holiday</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><th></th><th>Activity</th><th>Notes</th></tr><tr><td>Day 1</td><td>Arrive</td><td>• Introduction by manager<br>• Hotel dining room has view of the [[15]]</td></tr><tr><td>Day 2</td><td>Tynwald Exhibition and Peel</td><td>Tynwald may have been founded in [[16]] not 979.</td></tr><tr><td>Day 3</td><td>Trip to Snaifell</td><td>Travel along promenade in a tram; train to Laxey; train to [[17]] of Snaifell</td></tr><tr><td>Day 4</td><td>Free day</td><td>Company provides a [[18]] for local transport and heritage sites.</td></tr><tr><td>Day 5</td><td>Take the [[19]] railway train from Douglas to Port Erin</td><td>Free time, then coach to Castletwon- former [[20]] has old castle.</td></tr><tr><td>Day 6</td><td>Leave</td><td>Leave the island by Ferry or plane.</td></tr></table></div>"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 22,
+     "head": "Questions 21–22",
+     "instr": [
+      "Write <strong>NO MORE THAN ONE WORD</strong> in each gap"
+     ],
+     "html": "<p class=\"n-title\"><strong>New Zealand Government System</strong></p><ul><li>New Zealand system of government = a constitutional [[21]]</li><li>Elected House of Representatives = Parliament</li><li>Queen’s representative – Governor [[22]]</li></ul>"
+    },
+    {
+     "type": "html",
+     "from": 23,
+     "to": 25,
+     "head": "Questions 23–25",
+     "instr": [
+      "Complete the flow chart below:",
+      "Write <strong>ONE WORD ONLY</strong> in each gap"
+     ],
+     "html": "<div class=\"flow\"><div class=\"flow-box\">Distribution of power</div><p class=\"flow-arrow\">↓</p><div class=\"flow-cols\"><div><div class=\"flow-box\">Parliament</div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\">[[24]] the law</div></div><div><div class=\"flow-box\">[[23]]</div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\">Administers the law</div></div><div><div class=\"flow-box\">Judiciary</div><p class=\"flow-arrow\">↓</p><div class=\"flow-box\">[[25]] the law</div></div></div></div>"
+    },
+    {
+     "type": "mcq",
+     "from": 26,
+     "to": 30,
+     "head": "Questions 26–30",
+     "instr": [
+      "Choose the correct letters <strong>A, B or C</strong>"
+     ],
+     "items": [
+      {
+       "n": 26,
+       "q": "A constitution containing rules for governing is",
+       "options": {
+        "A": "a written document.",
+        "B": "still a controversial form.",
+        "C": "an issue passed by Parliament."
+       }
+      },
+      {
+       "n": 27,
+       "q": "New Zealand has some unwritten",
+       "options": {
+        "A": "constitutions.",
+        "B": "simple laws.",
+        "C": "conventions."
+       }
+      },
+      {
+       "n": 28,
+       "q": "A parliament with only one chamber is called",
+       "options": {
+        "A": "House of Representatives.",
+        "B": "Upper House.",
+        "C": "Unicameral."
+       }
+      },
+      {
+       "n": 29,
+       "q": "New Zealand’s voting system is known as",
+       "options": {
+        "A": "Member of Political Party.",
+        "B": "Member Proportional Representation.",
+        "C": "Member of Parliament Representatives."
+       }
+      },
+      {
+       "n": 30,
+       "q": "Political parties are represented proportionally in parliament according to",
+       "options": {
+        "A": "the share of votes gained in the election.",
+        "B": "the share of votes in preferred political party.",
+        "C": "the share of votes in every party"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 31,
+     "to": 40,
+     "head": "Questions 31–40",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>ONE WORD ONLY</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>A museum in Japan</strong></p><ul><li>The museum accommodates a diverse range of artworks.</li><li>The museum is surrounded by [[31]]</li><li>The design was based on a Chinese [[32]] the architect knew.</li><li>Visitors can approach the museum through a [[33]] and over a bridge.</li><li>After getting into the building, a glass [[34]] can be noticed immediately.</li><li>Visitors feel like being [[35]] because of the light.</li></ul><p>Advantages of underground houses:</p><ul><li>There is less [[36]]</li><li>They are at a lower risk of [[37]]</li><li>They do better in energy conservation.</li></ul><p>Disadvantages of underground houses:</p><ul><li>People may feel they do not have enough [[38]] (but they are already used to [[39]] shopping centres).</li><li>Places suffering from [[40]] cannot be used to construct underground buildings.</li></ul>"
+    }
+   ]
+  }
+ ]
+}
